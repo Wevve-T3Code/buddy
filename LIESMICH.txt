@@ -1,0 +1,18 @@
+﻿Claude Pet - Buddy
+==================
+
+1. Den Ordner irgendwohin entpacken, z. B. nach Dokumente\ClaudePet
+   (nicht direkt aus der ZIP starten).
+2. ClaudePet.exe doppelklicken.
+   Falls Windows warnt: "Weitere Informationen" -> "Trotzdem ausfuehren".
+3. Rechtsklick auf Buddy -> "Mit Windows starten", dann ist er nach jedem Hochfahren da.
+
+Buddy laeuft ganz allein - Claude muss dafuer nicht offen sein.
+Nur fuer "Claude etwas fragen" braucht er Claude Code (angemeldet) oder einen API-Schluessel
+(Pet-Manager -> Claude fragen).
+
+Sprache: Rechtsklick -> "Sprache" (Deutsch / English) oder im Pet-Manager.
+
+Inoffizielles Fanprojekt, nicht von Anthropic.
+
+
