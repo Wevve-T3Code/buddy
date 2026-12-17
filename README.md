@@ -1,11 +1,13 @@
-# Claude Pet – Buddy
+# Buddy
 
 Ein kleiner Pixel-Begleiter für den Windows-Desktop: chillt unten am Bildschirmrand, will gefüttert und gestreichelt werden und kann auf Wunsch Claude Fragen stellen.
 
 > Inoffizielles Fanprojekt, nicht von Anthropic.
 
 ## Download
-Fertige `ClaudePet.exe` (als ZIP) unter **Releases**. Anleitung: [LIESMICH.txt](LIESMICH.txt).
+[Buddy für Windows herunterladen](https://github.com/Wevve-T3Code/buddy/releases/latest/download/ClaudePet.zip). Entpacke `ClaudePet.zip` und starte `ClaudePet.exe`. Anleitung: [LIESMICH.txt](LIESMICH.txt).
+
+Du suchst den kleinen Kollegen mit der Peitsche für Windows, macOS und Linux? Den findest du bei [Whip Buddy](https://github.com/Wevve-T3Code/whip-buddy).
 
 ## Bedienung
 - Linksklick = streicheln, ziehen = herumtragen
